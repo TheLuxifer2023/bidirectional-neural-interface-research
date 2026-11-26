@@ -1,8 +1,8 @@
-[![DOI](https://zenodo.org/badge/github/1473270631.svg)](https://doi.org/10.5281/zenodo.24563607)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24563608.svg)](https://doi.org/10.5281/zenodo.24563608)
 
 # Bidirectional Neural Interface Research
 
-**Version:** 0.1.0 — prepared for public release. [Changelog](CHANGELOG.md) · [Validation report](VALIDATION.md)
+**Version:** 0.1.0 — published on November 26, 2026. [Changelog](CHANGELOG.md) · [Validation report](VALIDATION.md)
 
 A computational research program on what a bidirectional brain–computer interface can reliably observe, decide, and verify in an interactive virtual environment.
 
