@@ -1,0 +1,16 @@
+cff-version: "1.2.0"
+title: "Bidirectional Neural Interface Research"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+message: "If you use this research software, please cite it using the following metadata."
+authors:
+  - given-names: "Daniil"
+    family-names: "Tepliakov"
+    orcid: "https://orcid.org/0009-0002-1536-6585"
+abstract: "Computational research software and reproducible analyses for observability, timing, and verification in bidirectional neural interfaces for virtual sensorimotor interaction."
+keywords:
+  - brain-computer interfaces
+  - computational neuroscience
+  - sensorimotor interaction
+  - reproducibility

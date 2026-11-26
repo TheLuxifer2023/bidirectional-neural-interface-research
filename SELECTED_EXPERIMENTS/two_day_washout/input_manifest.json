@@ -1,0 +1,1033 @@
+{
+  "project": "OpenNeuro ds004021 v1.0.1",
+  "doi": "10.18112/openneuro.ds004021.v1.0.1",
+  "license": "CC0",
+  "commit": "c220f4b343ebf50c6c13c5fc9d6c0cb3ef82b15c",
+  "tree_sha256": "8b83970ddc217b452f871aa4e444ef7a3fe9fc797561bc874f4996b3a6b5535d",
+  "files": [
+    {
+      "rank": 1,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-01/ses-01/func/sub-01_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "e673fbd275ff412d3ee82082916f4a79d78e9ae8",
+      "bytes": 20029
+    },
+    {
+      "rank": 1,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-01/ses-01/func/sub-01_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "1663a75469f0f2302fee9acc15292fa690add236",
+      "bytes": 5304
+    },
+    {
+      "rank": 1,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-01/ses-02/func/sub-01_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "82fecac0b184984d8ea5cb2d581469c8fda0c383",
+      "bytes": 20033
+    },
+    {
+      "rank": 1,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-01/ses-02/func/sub-01_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "0625683a2df0ac68e986fef42ef5fb714337919a",
+      "bytes": 5304
+    },
+    {
+      "rank": 2,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-02/ses-01/func/sub-02_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "ec501d5556eac531325599c39b24c774d0e6e89c",
+      "bytes": 19920
+    },
+    {
+      "rank": 2,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-02/ses-01/func/sub-02_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "2ae91b6d07ae27bb09eb66fa645aa8b9d7d20dd6",
+      "bytes": 5298
+    },
+    {
+      "rank": 2,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-02/ses-02/func/sub-02_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "bd56fa9c2aacafb582557dc1773953c36ca77035",
+      "bytes": 19943
+    },
+    {
+      "rank": 2,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-02/ses-02/func/sub-02_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "27b67f1a9b1d9b916751ee1b1906c3440e92f889",
+      "bytes": 5268
+    },
+    {
+      "rank": 3,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-03/ses-01/func/sub-03_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "f26f6025742bc675f04713721df2f5165e45df13",
+      "bytes": 20013
+    },
+    {
+      "rank": 3,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-03/ses-01/func/sub-03_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "a1cd30ce7790bd6236b96626f6864454c0d48c06",
+      "bytes": 5288
+    },
+    {
+      "rank": 3,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-03/ses-02/func/sub-03_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "a47c4b2e0756f183334375260238b14ea89080c8",
+      "bytes": 20062
+    },
+    {
+      "rank": 3,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-03/ses-02/func/sub-03_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "54e1200a2d1d297e5f15a388ff524ac9e1872dcf",
+      "bytes": 5272
+    },
+    {
+      "rank": 4,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-06/ses-01/func/sub-06_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "5ee71a0b7189ddf715aa9febfd96735172167f26",
+      "bytes": 20033
+    },
+    {
+      "rank": 4,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-06/ses-01/func/sub-06_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "ae5952f976fac9724a5206d99b62f847084e522d",
+      "bytes": 5305
+    },
+    {
+      "rank": 4,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-06/ses-02/func/sub-06_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "cf3867d06e5eac61a0c7fd54701e5ed130c62ce2",
+      "bytes": 20048
+    },
+    {
+      "rank": 4,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-06/ses-02/func/sub-06_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "384b6f9f2f06d15fcf8c7af527346dde4b38b09b",
+      "bytes": 5296
+    },
+    {
+      "rank": 5,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-07/ses-01/func/sub-07_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "1e3447bc521d057cae266142cf961ddebf63ed9c",
+      "bytes": 20073
+    },
+    {
+      "rank": 5,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-07/ses-01/func/sub-07_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "5a579e6b8f0c68051261a4f5ba3eac728c55307a",
+      "bytes": 5276
+    },
+    {
+      "rank": 5,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-07/ses-02/func/sub-07_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "282bc339faa086fb19f81c2826e1e39bc6dcaf88",
+      "bytes": 20045
+    },
+    {
+      "rank": 5,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-07/ses-02/func/sub-07_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "e4b9947f28f4d53cfefa9ce095e5a06dc303bfa9",
+      "bytes": 5276
+    },
+    {
+      "rank": 6,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-08/ses-01/func/sub-08_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "28e40720d4bf9c0c65ac9423dd9306fae009b1f4",
+      "bytes": 20007
+    },
+    {
+      "rank": 6,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-08/ses-01/func/sub-08_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "86023d50af756d52dc60aea2f0a5e56edcac1881",
+      "bytes": 5300
+    },
+    {
+      "rank": 6,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-08/ses-02/func/sub-08_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "d37b50d6451cacc10bad052c7818172e1e6df883",
+      "bytes": 20016
+    },
+    {
+      "rank": 6,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-08/ses-02/func/sub-08_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "0f0cbf358565cfa02eb43c32d8b0b401dbef929a",
+      "bytes": 5300
+    },
+    {
+      "rank": 7,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-09/ses-01/func/sub-09_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "fdc7784714b30f245a0b4810b9f6e00be0638a97",
+      "bytes": 19826
+    },
+    {
+      "rank": 7,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-09/ses-01/func/sub-09_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "8ec5d9c53f9e3266ecd712b561e5472ddf2fdf6f",
+      "bytes": 5281
+    },
+    {
+      "rank": 7,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-09/ses-02/func/sub-09_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "58ddb1060e4a1056478eafcc8d144ffaef2af179",
+      "bytes": 19972
+    },
+    {
+      "rank": 7,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-09/ses-02/func/sub-09_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "0f299145c6f4e9877357bb37fc81dca0de4ff32a",
+      "bytes": 5304
+    },
+    {
+      "rank": 8,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-10/ses-01/func/sub-10_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "1c16a5697bd1aed710d0603000c41f2f45244563",
+      "bytes": 20067
+    },
+    {
+      "rank": 8,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-10/ses-01/func/sub-10_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "fd575f9187a3ca731de0672f3a7aa7c84af1bcf6",
+      "bytes": 5289
+    },
+    {
+      "rank": 8,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-10/ses-02/func/sub-10_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "e47060f9d292b0bef88117648a8e14bf638c774c",
+      "bytes": 20072
+    },
+    {
+      "rank": 8,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-10/ses-02/func/sub-10_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "2463099d88a9509d8b6d8154a87db830f7b9da38",
+      "bytes": 5277
+    },
+    {
+      "rank": 9,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-11/ses-01/func/sub-11_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "6bca854dbcd7d0fcc5a0fdd11da8d40bc02fda5b",
+      "bytes": 20007
+    },
+    {
+      "rank": 9,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-11/ses-01/func/sub-11_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "3cb275c7c625e639de87ddd6ee0810e25cc4a7f8",
+      "bytes": 5268
+    },
+    {
+      "rank": 9,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-11/ses-02/func/sub-11_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "8abfaba0263c99a2e07b09ec43396ea65b50af6f",
+      "bytes": 20083
+    },
+    {
+      "rank": 9,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-11/ses-02/func/sub-11_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "ac8ce44f41832b1a5dd10677ebe9978278dda92e",
+      "bytes": 5256
+    },
+    {
+      "rank": 10,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-12/ses-01/func/sub-12_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "c17c63216007e33e56bb0133180cb2dea4717b0a",
+      "bytes": 19050
+    },
+    {
+      "rank": 10,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-12/ses-01/func/sub-12_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "30b1043fa9c26977f0e560c53fb07132cad3e17c",
+      "bytes": 5291
+    },
+    {
+      "rank": 10,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-12/ses-02/func/sub-12_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "366b1e89d07cc4fc49f62a6956f889f8fd6cb3b3",
+      "bytes": 19807
+    },
+    {
+      "rank": 10,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-12/ses-02/func/sub-12_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "bdc694a5be5a6b52c2393c0b73a46517ceb7c877",
+      "bytes": 5273
+    },
+    {
+      "rank": 11,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-13/ses-01/func/sub-13_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "52f64ac365d5425c8893967ce7a7a9aefa92e19c",
+      "bytes": 20004
+    },
+    {
+      "rank": 11,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-13/ses-01/func/sub-13_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "251c3260d4343a74fd13d42f33bba949f5c4c728",
+      "bytes": 5284
+    },
+    {
+      "rank": 11,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-13/ses-02/func/sub-13_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "56001577e3369edf0aa678117e4c916dd66bb3f1",
+      "bytes": 20027
+    },
+    {
+      "rank": 11,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-13/ses-02/func/sub-13_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "dab6185d510bdc8d386bed5cc6e87962673b16a2",
+      "bytes": 5299
+    },
+    {
+      "rank": 12,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-14/ses-01/func/sub-14_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "b815cd315bcba8e4e8cf2f1b8ad29845b5754171",
+      "bytes": 19991
+    },
+    {
+      "rank": 12,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-14/ses-01/func/sub-14_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "5ec36a8305570b0c8bb71b8f0258377a2cf8145f",
+      "bytes": 5308
+    },
+    {
+      "rank": 12,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-14/ses-02/func/sub-14_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "e21bc2ff8dda2b67a1c663bdecd38c1bc7270cf2",
+      "bytes": 20058
+    },
+    {
+      "rank": 12,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-14/ses-02/func/sub-14_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "ea42f5178ec40be085f8bd6f074d1126b4d19db4",
+      "bytes": 5278
+    },
+    {
+      "rank": 13,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-15/ses-01/func/sub-15_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "3589605dbb22e27847fe3a0900f16e0ac7a19f4b",
+      "bytes": 20155
+    },
+    {
+      "rank": 13,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-15/ses-01/func/sub-15_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "3ec57deef64a7c526a66e89edd6229854bf5ed17",
+      "bytes": 5280
+    },
+    {
+      "rank": 13,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-15/ses-02/func/sub-15_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "02f0d1f8e94292434efe12c44aba5aecee1d205f",
+      "bytes": 20102
+    },
+    {
+      "rank": 13,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-15/ses-02/func/sub-15_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "3a40e1d8b940630e78aacc48908924ff9b6acb38",
+      "bytes": 5265
+    },
+    {
+      "rank": 14,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-16/ses-01/func/sub-16_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "bc775bd2bd3cc0276336859b4c6f6d8d5888507e",
+      "bytes": 19915
+    },
+    {
+      "rank": 14,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-16/ses-01/func/sub-16_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "4443209d1fe4a37973742dd30d6e9f1e3c1c9136",
+      "bytes": 5312
+    },
+    {
+      "rank": 14,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-16/ses-02/func/sub-16_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "f8f49c22218cc9451c0f85bf81ad5f193570b435",
+      "bytes": 19926
+    },
+    {
+      "rank": 14,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-16/ses-02/func/sub-16_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "09cf9cb02b43ba6409f45617b166f8473af8773e",
+      "bytes": 5276
+    },
+    {
+      "rank": 15,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-18/ses-01/func/sub-18_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "e874c2ddc93ac401b38de610671c7f14aef4acb3",
+      "bytes": 19980
+    },
+    {
+      "rank": 15,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-18/ses-01/func/sub-18_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "6f761b51af7924e07f12fdb599f7e366a2875dc5",
+      "bytes": 5309
+    },
+    {
+      "rank": 15,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-18/ses-02/func/sub-18_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "a4fe06a7d0579174a3cb914c5709f9b21a327bb6",
+      "bytes": 20103
+    },
+    {
+      "rank": 15,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-18/ses-02/func/sub-18_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "50799c19d2a5132936683a17cbdf765b79907ac3",
+      "bytes": 5302
+    },
+    {
+      "rank": 16,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-19/ses-01/func/sub-19_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "26a8facd554c2fb812081609df468bdc5ecc1c8e",
+      "bytes": 19985
+    },
+    {
+      "rank": 16,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-19/ses-01/func/sub-19_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "18878f51bfcc869149e66dc56086f5b0eb3f9a58",
+      "bytes": 5261
+    },
+    {
+      "rank": 16,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-19/ses-02/func/sub-19_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "b8739005194722c3c479af1536ba06531a503eca",
+      "bytes": 20056
+    },
+    {
+      "rank": 16,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-19/ses-02/func/sub-19_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "cb4f8ec3dcee91cb0ea86758d17f928e99e44db1",
+      "bytes": 5267
+    },
+    {
+      "rank": 17,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-20/ses-01/func/sub-20_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "0baeaaa8ef3e86f2d97ff98932be5a4b5e645482",
+      "bytes": 19998
+    },
+    {
+      "rank": 17,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-20/ses-01/func/sub-20_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "fd4de2f19ccac710499073b2e8d1c1e3f95ef78a",
+      "bytes": 5290
+    },
+    {
+      "rank": 17,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-20/ses-02/func/sub-20_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "bc35326a3d2c946fa60da70fd6900101ea4a8244",
+      "bytes": 20024
+    },
+    {
+      "rank": 17,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-20/ses-02/func/sub-20_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "f52df5ec00a12cb9f97bed9e46dc5e1f4b9660d4",
+      "bytes": 5288
+    },
+    {
+      "rank": 18,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-21/ses-01/func/sub-21_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "0df83d6c89d636dabfb7900209ed47c869ae9a83",
+      "bytes": 20049
+    },
+    {
+      "rank": 18,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-21/ses-01/func/sub-21_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "26eb9c3be78d49bba3042560b09de3c26151a671",
+      "bytes": 5273
+    },
+    {
+      "rank": 18,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-21/ses-02/func/sub-21_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "6b6e68a96583ade583dd11d9e5275f1f26472efd",
+      "bytes": 20077
+    },
+    {
+      "rank": 18,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-21/ses-02/func/sub-21_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "54ab64540658d08dfec62d26ebe900ec6be476e9",
+      "bytes": 5277
+    },
+    {
+      "rank": 19,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-22/ses-01/func/sub-22_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "760796291b64b2227eb4b749e8f226b02b260b48",
+      "bytes": 20039
+    },
+    {
+      "rank": 19,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-22/ses-01/func/sub-22_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "82c4da0e4723879b53cc94896763cbb927a21638",
+      "bytes": 5274
+    },
+    {
+      "rank": 19,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-22/ses-02/func/sub-22_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "85339842c48dd3dd95d342497f929cb97c177278",
+      "bytes": 20067
+    },
+    {
+      "rank": 19,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-22/ses-02/func/sub-22_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "50fd945405e7667ecd35200be2e17bf3c6021615",
+      "bytes": 5275
+    },
+    {
+      "rank": 20,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-23/ses-01/func/sub-23_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "3666fbda1b36e87fd5f636e06e94897dfd272895",
+      "bytes": 19955
+    },
+    {
+      "rank": 20,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-23/ses-01/func/sub-23_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "04e755170b015894935ac87fc85c24a94b3d9e51",
+      "bytes": 5307
+    },
+    {
+      "rank": 20,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-23/ses-02/func/sub-23_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "d1973da3bea67e91970cc5eb0b24d15b8f8df42f",
+      "bytes": 19966
+    },
+    {
+      "rank": 20,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-23/ses-02/func/sub-23_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "6504304dd7816add5ae57b8d586a47f4f8683257",
+      "bytes": 5292
+    },
+    {
+      "rank": 21,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-24/ses-01/func/sub-24_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "fc65257563f894674cae6987d04874133e8a7c9c",
+      "bytes": 19868
+    },
+    {
+      "rank": 21,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-24/ses-01/func/sub-24_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "3d3718de59d81666691760c0991f0d9b5ed39f7f",
+      "bytes": 5270
+    },
+    {
+      "rank": 21,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-24/ses-02/func/sub-24_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "a5b691d42cbfd83ccff6f9945fad92f0957691b3",
+      "bytes": 20043
+    },
+    {
+      "rank": 21,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-24/ses-02/func/sub-24_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "e051c0ef9a03420633a14c27aa861e3296ecc8fa",
+      "bytes": 5244
+    },
+    {
+      "rank": 22,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-25/ses-01/func/sub-25_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "c7f5ee362ef7988b9897e70d05061a54b15b6c62",
+      "bytes": 19794
+    },
+    {
+      "rank": 22,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-25/ses-01/func/sub-25_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "74893f1e2b67d7989b022051d892fc11d40709c6",
+      "bytes": 5240
+    },
+    {
+      "rank": 22,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-25/ses-02/func/sub-25_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "97cd66e0548dd279f6cdfb62cc33b1e67ceb060e",
+      "bytes": 19985
+    },
+    {
+      "rank": 22,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-25/ses-02/func/sub-25_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "b436fd3a6f3d241c89c61e8f07b62bfcfdcaccbe",
+      "bytes": 5276
+    },
+    {
+      "rank": 23,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-26/ses-01/func/sub-26_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "a40e74cb3211ed82f8b3642f303f7c1a142c3a9c",
+      "bytes": 20080
+    },
+    {
+      "rank": 23,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-26/ses-01/func/sub-26_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "4976439436ceffc3240c6e84bf376a3df3a0a74e",
+      "bytes": 5273
+    },
+    {
+      "rank": 23,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-26/ses-02/func/sub-26_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "23d050ad02979013e1da801d61763eda7e427dd1",
+      "bytes": 20065
+    },
+    {
+      "rank": 23,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-26/ses-02/func/sub-26_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "90810c5e756aae05ecc73520fb4bb82fe5203e4f",
+      "bytes": 5282
+    },
+    {
+      "rank": 24,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-27/ses-01/func/sub-27_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "ed7f615918cc6d3678861615c135c85eeac7d960",
+      "bytes": 19881
+    },
+    {
+      "rank": 24,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-27/ses-01/func/sub-27_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "dadf354502ad52c3534afee0d3f15d6f54230c57",
+      "bytes": 5257
+    },
+    {
+      "rank": 24,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-27/ses-02/func/sub-27_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "8be5420701812f8e04cd8b4d276cf9df289564e1",
+      "bytes": 19938
+    },
+    {
+      "rank": 24,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-27/ses-02/func/sub-27_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "ca27edeadc8dbeaaac164331c6ae29e6b71d6891",
+      "bytes": 5257
+    },
+    {
+      "rank": 25,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-28/ses-01/func/sub-28_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "d3999c1c01e23eb0fe39abfa830b35ff3ede0673",
+      "bytes": 19949
+    },
+    {
+      "rank": 25,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-28/ses-01/func/sub-28_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "3ce4d2894b069187177721eb7e60ad826a280844",
+      "bytes": 5303
+    },
+    {
+      "rank": 25,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-28/ses-02/func/sub-28_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "e1e3ea15d5dafa644ea89e8c9ac0b73f1426832e",
+      "bytes": 20011
+    },
+    {
+      "rank": 25,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-28/ses-02/func/sub-28_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "d3ee5b50beb41c2dd046bb0ced2e8f8b5b6cf0e4",
+      "bytes": 5289
+    },
+    {
+      "rank": 26,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-29/ses-01/func/sub-29_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "e758433bd473823cfb04687c549c25e7efbcf417",
+      "bytes": 20122
+    },
+    {
+      "rank": 26,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-29/ses-01/func/sub-29_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "adc4a116b01dae04eb2d91225dc42f8aad03bd8f",
+      "bytes": 5276
+    },
+    {
+      "rank": 26,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-29/ses-02/func/sub-29_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "6cebcf71eadb1d4ef792a92f9ef1b778e87e2e54",
+      "bytes": 20143
+    },
+    {
+      "rank": 26,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-29/ses-02/func/sub-29_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "e0908a6d9b6bd1030042437142268ee166abdf4a",
+      "bytes": 5280
+    },
+    {
+      "rank": 27,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-30/ses-01/func/sub-30_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "53211a383a88702b07ccc50cdcfe88223dd635ef",
+      "bytes": 20049
+    },
+    {
+      "rank": 27,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-30/ses-01/func/sub-30_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "0b9791a9a2135ae6a5a181dcaf3c26b8f4f0838f",
+      "bytes": 5282
+    },
+    {
+      "rank": 27,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-30/ses-02/func/sub-30_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "4810b7a6f3777ec634ab76bb85116d6454b06cfd",
+      "bytes": 20088
+    },
+    {
+      "rank": 27,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-30/ses-02/func/sub-30_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "e6a1bf28fc936de4f0f920638ea2d848ed2205c7",
+      "bytes": 5279
+    },
+    {
+      "rank": 28,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-31/ses-01/func/sub-31_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "dedd2b8620dd3e13b1b7eb32615003c196de0435",
+      "bytes": 19986
+    },
+    {
+      "rank": 28,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-31/ses-01/func/sub-31_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "eb87ddc9e5bac91363ed799938998a8c461258e8",
+      "bytes": 5287
+    },
+    {
+      "rank": 28,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-31/ses-02/func/sub-31_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "032a46a95f8348697f3071eff7260419278cfba9",
+      "bytes": 20112
+    },
+    {
+      "rank": 28,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-31/ses-02/func/sub-31_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "3bb1ddb6762aa2332eab3eb9bc5c6d7c0f961329",
+      "bytes": 5255
+    },
+    {
+      "rank": 29,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-34/ses-01/func/sub-34_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "5022c2ab2335766ee257128dddd7f08654dc7fbd",
+      "bytes": 20057
+    },
+    {
+      "rank": 29,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-34/ses-01/func/sub-34_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "1c41e81b25a5af919996d48646b9e83a19e0fbf0",
+      "bytes": 5284
+    },
+    {
+      "rank": 29,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-34/ses-02/func/sub-34_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "2c5f5ac82d9c6247f9c55924e287c70ea655900f",
+      "bytes": 20061
+    },
+    {
+      "rank": 29,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-34/ses-02/func/sub-34_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "6ae97d2975501638bcae0fcabb8c3afb3962dbea",
+      "bytes": 5280
+    },
+    {
+      "rank": 30,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-36/ses-01/func/sub-36_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "d271c38edf61056dfccda360a73ab49af3463bd5",
+      "bytes": 20092
+    },
+    {
+      "rank": 30,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-36/ses-01/func/sub-36_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "5b63a1ede5aaa4d33e726330538573c100525fd1",
+      "bytes": 5280
+    },
+    {
+      "rank": 30,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-36/ses-02/func/sub-36_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "55e391606ad5232302a4a9960c0ec810234e5f9a",
+      "bytes": 20020
+    },
+    {
+      "rank": 30,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-36/ses-02/func/sub-36_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "d9bf10153331bea3a61618e2c05464fbc482fb98",
+      "bytes": 5251
+    },
+    {
+      "rank": 31,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-37/ses-01/func/sub-37_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "403c5d8a1bed1f976e5a2cf29be11b2f48ca19a2",
+      "bytes": 20011
+    },
+    {
+      "rank": 31,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-37/ses-01/func/sub-37_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "1f8ae23669c0dc09f6d3ffe2ae8a78a974b4a189",
+      "bytes": 5293
+    },
+    {
+      "rank": 31,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-37/ses-02/func/sub-37_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "9a45cd88485e3828bd7100c507992958812dfe8b",
+      "bytes": 20060
+    },
+    {
+      "rank": 31,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-37/ses-02/func/sub-37_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "cdbbd2207c4ddde43b1dab76248ea90600dda84a",
+      "bytes": 5305
+    },
+    {
+      "rank": 32,
+      "type": "rotation",
+      "day": 1,
+      "path": "sub-39/ses-01/func/sub-39_ses-01_task-rotation_events.tsv",
+      "git_blob_sha1": "0714d20c8eb3c6bbc17f543eb75570b15c72ccc3",
+      "bytes": 20087
+    },
+    {
+      "rank": 32,
+      "type": "washout",
+      "day": 1,
+      "path": "sub-39/ses-01/func/sub-39_ses-01_task-washout_events.tsv",
+      "git_blob_sha1": "86f9b244d0126b4cca99052f750d9d39f65a62b7",
+      "bytes": 5259
+    },
+    {
+      "rank": 32,
+      "type": "rotation",
+      "day": 2,
+      "path": "sub-39/ses-02/func/sub-39_ses-02_task-rotation_events.tsv",
+      "git_blob_sha1": "572324220afcbd6c5e394cda9a094f328f5cffca",
+      "bytes": 20117
+    },
+    {
+      "rank": 32,
+      "type": "washout",
+      "day": 2,
+      "path": "sub-39/ses-02/func/sub-39_ses-02_task-washout_events.tsv",
+      "git_blob_sha1": "f24904c8f48b2c85c41e3846cd568b19a232f38d",
+      "bytes": 5288
+    }
+  ]
+}
